@@ -1,0 +1,182 @@
+{
+  "Machine Learning Engineer": [
+    {
+      "phase": 1,
+      "resources": [
+        { "type": "youtube", "title": "Python Full Course for Beginners", "creator": "freeCodeCamp", "difficulty": "Beginner", "duration": "12 hours", "reason": "Best-rated zero-to-hero Python course. Covers every topic in Month 1 with hands-on exercises." },
+        { "type": "youtube", "title": "Python for Data Science", "creator": "Corey Schafer", "difficulty": "Beginner", "duration": "6 hours", "reason": "Focused on Python features you will use most in ML: list comprehensions, generators, file I/O." },
+        { "type": "book", "title": "Python Crash Course", "creator": "Eric Matthes", "difficulty": "Beginner", "duration": "4 weeks", "reason": "Project-based approach. You build 3 real projects by the end, reinforcing every concept." },
+        { "type": "project", "title": "CLI Task Manager", "creator": "Self-guided", "difficulty": "Beginner", "duration": "1 week", "reason": "Applies file I/O, functions, and error handling in a single cohesive project." }
+      ]
+    },
+    {
+      "phase": 2,
+      "resources": [
+        { "type": "youtube", "title": "Mathematics for Machine Learning", "creator": "3Blue1Brown", "difficulty": "Intermediate", "duration": "8 hours", "reason": "Visual explanations of linear algebra and calculus that make abstract concepts intuitive." },
+        { "type": "course", "title": "Mathematics for ML Specialization", "creator": "Imperial College — Coursera", "difficulty": "Intermediate", "duration": "6 weeks", "reason": "University-grade content with auto-graded assignments. Covers exactly the math ML needs." },
+        { "type": "book", "title": "Introduction to Statistical Learning", "creator": "James, Witten, Hastie, Tibshirani", "difficulty": "Intermediate", "duration": "6 weeks", "reason": "The go-to stats reference for ML practitioners. Free PDF available from the authors." }
+      ]
+    },
+    {
+      "phase": 3,
+      "resources": [
+        { "type": "youtube", "title": "Pandas Complete Tutorial", "creator": "Corey Schafer", "difficulty": "Beginner", "duration": "4 hours", "reason": "Practical walkthrough of every Pandas operation you will use for data cleaning." },
+        { "type": "course", "title": "Data Analysis with Python", "creator": "freeCodeCamp — Certification", "difficulty": "Beginner", "duration": "4 weeks", "reason": "Free certification. Covers NumPy, Pandas, and Matplotlib with 5 graded projects." },
+        { "type": "project", "title": "COVID-19 Data Dashboard", "creator": "Self-guided", "difficulty": "Intermediate", "duration": "2 weeks", "reason": "Real-world dataset. Practices data cleaning, analysis, and visualization in one project." }
+      ]
+    },
+    {
+      "phase": 5,
+      "resources": [
+        { "type": "course", "title": "Machine Learning by Andrew Ng", "creator": "Stanford — Coursera", "difficulty": "Intermediate", "duration": "8 weeks", "reason": "The definitive ML course. 4.9-star rating from 4M+ learners. Covers regression through neural nets." },
+        { "type": "youtube", "title": "Machine Learning Roadmap", "creator": "Krish Naik", "difficulty": "Intermediate", "duration": "16 hours", "reason": "Practical, code-first approach to every major ML algorithm with Scikit-learn." },
+        { "type": "book", "title": "Hands-on Machine Learning", "creator": "Aurélien Géron", "difficulty": "Intermediate", "duration": "8 weeks", "reason": "Industry standard reference. Every chapter includes runnable Jupyter notebooks." },
+        { "type": "project", "title": "House Price Prediction", "creator": "Kaggle", "difficulty": "Intermediate", "duration": "2 weeks", "reason": "Classic ML project. Teaches feature engineering, model selection, and evaluation on real data." }
+      ]
+    },
+    {
+      "phase": 7,
+      "resources": [
+        { "type": "course", "title": "Deep Learning Specialization", "creator": "DeepLearning.AI — Coursera", "difficulty": "Advanced", "duration": "8 weeks", "reason": "Andrew Ng's deep learning series. Covers CNNs, RNNs, and practical optimization techniques." },
+        { "type": "youtube", "title": "Neural Networks from Scratch", "creator": "Sentdex", "difficulty": "Intermediate", "duration": "10 hours", "reason": "Build a neural network with only NumPy. Deep understanding of backpropagation." },
+        { "type": "project", "title": "Image Classifier (CIFAR-10)", "creator": "Self-guided", "difficulty": "Advanced", "duration": "2 weeks", "reason": "End-to-end CNN project: data augmentation, training, evaluation, and deployment." }
+      ]
+    },
+    {
+      "phase": 9,
+      "resources": [
+        { "type": "project", "title": "Movie Recommendation System", "creator": "Self-guided", "difficulty": "Advanced", "duration": "3 weeks", "reason": "Capstone combining collaborative filtering, content-based methods, and API deployment." },
+        { "type": "project", "title": "Spam Detection API", "creator": "Self-guided", "difficulty": "Intermediate", "duration": "1 week", "reason": "NLP classification deployed as a REST API. Demonstrates full ML pipeline." },
+        { "type": "course", "title": "MLOps Specialization", "creator": "DeepLearning.AI", "difficulty": "Advanced", "duration": "4 weeks", "reason": "Learn model deployment, monitoring, and CI/CD for ML systems." }
+      ]
+    }
+  ],
+  "Software Engineer": [
+    {
+      "phase": 1,
+      "resources": [
+        { "type": "youtube", "title": "JavaScript Full Course", "creator": "freeCodeCamp", "difficulty": "Beginner", "duration": "8 hours", "reason": "Comprehensive JS course covering everything from variables to async/await." },
+        { "type": "book", "title": "Eloquent JavaScript", "creator": "Marijn Haverbeke", "difficulty": "Beginner", "duration": "6 weeks", "reason": "Free online book. Excellent for understanding programming concepts deeply." },
+        { "type": "course", "title": "CS50 — Intro to Computer Science", "creator": "Harvard — edX", "difficulty": "Beginner", "duration": "10 weeks", "reason": "Best-in-class CS fundamentals. David Malan's lectures are legendary for clarity." }
+      ]
+    },
+    {
+      "phase": 2,
+      "resources": [
+        { "type": "youtube", "title": "Data Structures Easy to Advanced", "creator": "freeCodeCamp (William Fiset)", "difficulty": "Intermediate", "duration": "8 hours", "reason": "Visual explanations with code for every major data structure." },
+        { "type": "course", "title": "Neetcode.io Roadmap", "creator": "Neetcode", "difficulty": "Intermediate", "duration": "8 weeks", "reason": "Curated 150 problems organized by pattern. The most efficient path to interview readiness." },
+        { "type": "book", "title": "Cracking the Coding Interview", "creator": "Gayle Laakmann McDowell", "difficulty": "Intermediate", "duration": "8 weeks", "reason": "189 problems with detailed solutions. The industry-standard interview prep book." }
+      ]
+    },
+    {
+      "phase": 4,
+      "resources": [
+        { "type": "youtube", "title": "React JS Full Course", "creator": "Traversy Media", "difficulty": "Beginner", "duration": "6 hours", "reason": "Project-based React tutorial covering hooks, state, and routing." },
+        { "type": "course", "title": "The Odin Project — Full Stack", "creator": "The Odin Project", "difficulty": "Intermediate", "duration": "12 weeks", "reason": "Free, project-heavy curriculum. Builds real-world apps with modern tooling." },
+        { "type": "project", "title": "Portfolio Website", "creator": "Self-guided", "difficulty": "Beginner", "duration": "1 week", "reason": "Showcases your HTML/CSS/JS skills. Every developer needs a portfolio site." }
+      ]
+    },
+    {
+      "phase": 5,
+      "resources": [
+        { "type": "youtube", "title": "Node.js & Express Crash Course", "creator": "Traversy Media", "difficulty": "Intermediate", "duration": "3 hours", "reason": "Fast-paced intro to server-side JavaScript with practical API building." },
+        { "type": "course", "title": "Backend Developer Roadmap", "creator": "roadmap.sh", "difficulty": "Intermediate", "duration": "Ongoing", "reason": "Community-maintained learning path. Covers every backend concept you need." },
+        { "type": "project", "title": "Task Management API", "creator": "Self-guided", "difficulty": "Intermediate", "duration": "2 weeks", "reason": "Full CRUD API with auth. Demonstrates REST design, middleware, and error handling." }
+      ]
+    },
+    {
+      "phase": 7,
+      "resources": [
+        { "type": "youtube", "title": "System Design for Beginners", "creator": "ByteByteGo", "difficulty": "Intermediate", "duration": "5 hours", "reason": "Alex Xu's visual approach makes system design concepts immediately understandable." },
+        { "type": "book", "title": "Designing Data-Intensive Applications", "creator": "Martin Kleppmann", "difficulty": "Advanced", "duration": "8 weeks", "reason": "The bible of distributed systems. Every senior engineer should read this." },
+        { "type": "course", "title": "Grokking System Design", "creator": "Educative", "difficulty": "Advanced", "duration": "4 weeks", "reason": "Interactive course with 25+ system design problems and solutions." }
+      ]
+    }
+  ],
+  "UI UX Designer": [
+    {
+      "phase": 1,
+      "resources": [
+        { "type": "youtube", "title": "Design Principles for Beginners", "creator": "The Futur", "difficulty": "Beginner", "duration": "4 hours", "reason": "Chris Do breaks down typography, color, and layout in an engaging, practical way." },
+        { "type": "book", "title": "Refactoring UI", "creator": "Adam Wathan & Steve Schoger", "difficulty": "Beginner", "duration": "2 weeks", "reason": "Actionable design tips that immediately improve any interface. No theory fluff." },
+        { "type": "course", "title": "Google UX Design Certificate", "creator": "Google — Coursera", "difficulty": "Beginner", "duration": "6 months", "reason": "Industry-recognized certification. Covers the full UX process from research to prototyping." }
+      ]
+    },
+    {
+      "phase": 2,
+      "resources": [
+        { "type": "youtube", "title": "Figma Tutorial for Beginners", "creator": "Figma (Official)", "difficulty": "Beginner", "duration": "3 hours", "reason": "Official Figma tutorials covering Auto Layout, Components, and prototyping." },
+        { "type": "course", "title": "Figma UI/UX Design Essentials", "creator": "Daniel Scott — Udemy", "difficulty": "Beginner", "duration": "4 weeks", "reason": "Highest-rated Figma course. Hands-on projects build muscle memory with the tool." },
+        { "type": "project", "title": "Mobile App Mockup", "creator": "Self-guided", "difficulty": "Beginner", "duration": "1 week", "reason": "Apply Auto Layout and Components to design a real mobile app screen." }
+      ]
+    },
+    {
+      "phase": 3,
+      "resources": [
+        { "type": "book", "title": "Don't Make Me Think", "creator": "Steve Krug", "difficulty": "Beginner", "duration": "1 week", "reason": "Classic UX book. Short, witty, and permanently changes how you think about usability." },
+        { "type": "book", "title": "The Design of Everyday Things", "creator": "Don Norman", "difficulty": "Intermediate", "duration": "3 weeks", "reason": "Foundational UX text. Understanding affordances and feedback loops is essential." },
+        { "type": "project", "title": "Usability Test Report", "creator": "Self-guided", "difficulty": "Intermediate", "duration": "2 weeks", "reason": "Run 5 user tests on an existing app. Practice observation, note-taking, and reporting." }
+      ]
+    }
+  ],
+  "Doctor": [
+    {
+      "phase": 1,
+      "resources": [
+        { "type": "youtube", "title": "Physics — Mechanics Full Revision", "creator": "Physics Wallah", "difficulty": "Intermediate", "duration": "14 hours", "reason": "Alakh Pandey covers all NEET mechanics concepts with solved examples." },
+        { "type": "book", "title": "HC Verma — Concepts of Physics", "creator": "H.C. Verma", "difficulty": "Intermediate", "duration": "Ongoing", "reason": "The gold standard for physics problem-solving. Builds deep conceptual understanding." },
+        { "type": "course", "title": "NEET Physics Complete", "creator": "Unacademy", "difficulty": "Intermediate", "duration": "3 months", "reason": "Structured NEET-specific physics course with daily practice problems." }
+      ]
+    },
+    {
+      "phase": 3,
+      "resources": [
+        { "type": "youtube", "title": "Biology — Cell Biology", "creator": "Shomu's Biology", "difficulty": "Intermediate", "duration": "8 hours", "reason": "Detailed animations make complex cell processes easy to visualize and remember." },
+        { "type": "book", "title": "NCERT Biology (Class 11 & 12)", "creator": "NCERT", "difficulty": "Intermediate", "duration": "Ongoing", "reason": "80% of NEET Biology comes directly from NCERT. Read every line, memorize every diagram." },
+        { "type": "project", "title": "200 MCQ Practice Set", "creator": "Previous Year Papers", "difficulty": "Intermediate", "duration": "1 week", "reason": "Timed practice builds exam stamina. Focus on cell biology and biomolecules." }
+      ]
+    }
+  ],
+  "IAS Officer": [
+    {
+      "phase": 1,
+      "resources": [
+        { "type": "youtube", "title": "NCERT History Summary", "creator": "StudyIQ", "difficulty": "Beginner", "duration": "10 hours", "reason": "Covers all NCERT History chapters with UPSC-relevant highlights and mnemonics." },
+        { "type": "book", "title": "Indian Polity by M. Laxmikanth", "creator": "M. Laxmikanth", "difficulty": "Intermediate", "duration": "6 weeks", "reason": "The bible of Indian Polity for UPSC. Every serious aspirant reads this cover to cover." },
+        { "type": "course", "title": "UPSC Foundation Course", "creator": "Vision IAS", "difficulty": "Intermediate", "duration": "12 months", "reason": "Comprehensive UPSC preparation with test series, mentorship, and current affairs." }
+      ]
+    },
+    {
+      "phase": 4,
+      "resources": [
+        { "type": "book", "title": "Indian Economy by Ramesh Singh", "creator": "Ramesh Singh", "difficulty": "Intermediate", "duration": "4 weeks", "reason": "Covers all economic concepts relevant to UPSC with current data and examples." },
+        { "type": "youtube", "title": "Economy for UPSC", "creator": "Mrunal Patel", "difficulty": "Intermediate", "duration": "12 hours", "reason": "Budget analysis, banking, and fiscal policy explained with real-world context." }
+      ]
+    }
+  ],
+  "Entrepreneur": [
+    {
+      "phase": 1,
+      "resources": [
+        { "type": "book", "title": "The Lean Startup", "creator": "Eric Ries", "difficulty": "Beginner", "duration": "2 weeks", "reason": "The framework for validated learning. Build-measure-learn loop is essential for any founder." },
+        { "type": "youtube", "title": "How to Start a Startup", "creator": "Y Combinator (Sam Altman)", "difficulty": "Beginner", "duration": "20 hours", "reason": "Stanford lecture series by YC partners. Best free startup education available." },
+        { "type": "course", "title": "Startup School", "creator": "Y Combinator", "difficulty": "Beginner", "duration": "8 weeks", "reason": "Free YC curriculum with weekly assignments. Connect with other founders worldwide." }
+      ]
+    },
+    {
+      "phase": 2,
+      "resources": [
+        { "type": "youtube", "title": "Build Your MVP in 48 Hours", "creator": "Indie Hackers", "difficulty": "Intermediate", "duration": "3 hours", "reason": "Practical no-code/low-code approach to shipping your first product fast." },
+        { "type": "project", "title": "Landing Page & Waitlist", "creator": "Self-guided", "difficulty": "Beginner", "duration": "1 week", "reason": "Validate demand before building. If you can not get 50 signups, pivot the idea." }
+      ]
+    },
+    {
+      "phase": 5,
+      "resources": [
+        { "type": "book", "title": "Venture Deals", "creator": "Brad Feld & Jason Mendelson", "difficulty": "Advanced", "duration": "3 weeks", "reason": "Understand term sheets, valuation, and VC mechanics before walking into any meeting." },
+        { "type": "youtube", "title": "How to Pitch Your Startup", "creator": "Y Combinator", "difficulty": "Intermediate", "duration": "2 hours", "reason": "YC partners break down what makes a compelling 3-minute pitch." },
+        { "type": "project", "title": "Pitch Deck v1", "creator": "Self-guided", "difficulty": "Intermediate", "duration": "1 week", "reason": "10-slide pitch deck: problem, solution, market, traction, team, ask. Iterate with 5 people." }
+      ]
+    }
+  ]
+}

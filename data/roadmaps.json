@@ -1,0 +1,284 @@
+{
+  "Machine Learning Engineer": {
+    "title": "Machine Learning Engineer",
+    "duration": "9 Months",
+    "totalTasks": 47,
+    "phases": [
+      {
+        "month": 1,
+        "title": "Python Fundamentals",
+        "topics": ["Variables & Data Types", "Loops & Conditionals", "Functions & Modules", "File I/O & Error Handling", "Mini Project — CLI Task Manager"]
+      },
+      {
+        "month": 2,
+        "title": "Mathematics for ML",
+        "topics": ["Linear Algebra Basics", "Probability & Statistics", "Calculus for Optimization", "Mini Project — Statistical Analyzer"]
+      },
+      {
+        "month": 3,
+        "title": "Data Analysis with Python",
+        "topics": ["NumPy Arrays & Operations", "Pandas DataFrames", "Data Cleaning Techniques", "Exploratory Data Analysis", "Mini Project — COVID Data Dashboard"]
+      },
+      {
+        "month": 4,
+        "title": "Data Visualization",
+        "topics": ["Matplotlib Fundamentals", "Seaborn for Statistical Plots", "Interactive Plots with Plotly", "Mini Project — Sales Analytics Report"]
+      },
+      {
+        "month": 5,
+        "title": "Machine Learning Basics",
+        "topics": ["Scikit-learn Pipeline", "Linear & Logistic Regression", "Decision Trees & Random Forest", "Model Evaluation Metrics", "Project — House Price Prediction"]
+      },
+      {
+        "month": 6,
+        "title": "Advanced Machine Learning",
+        "topics": ["Support Vector Machines", "K-Means & Hierarchical Clustering", "Dimensionality Reduction (PCA)", "Ensemble Methods (XGBoost)", "Project — Customer Segmentation"]
+      },
+      {
+        "month": 7,
+        "title": "Deep Learning",
+        "topics": ["Neural Network Fundamentals", "TensorFlow & Keras Setup", "CNNs for Image Classification", "Transfer Learning", "Project — Image Classifier (CIFAR-10)"]
+      },
+      {
+        "month": 8,
+        "title": "NLP & Specialization",
+        "topics": ["Text Preprocessing & Tokenization", "Word Embeddings (Word2Vec)", "Recurrent Neural Networks", "Transformer Architecture Basics", "Project — Sentiment Analysis API"]
+      },
+      {
+        "month": 9,
+        "title": "Capstone & Portfolio",
+        "topics": ["End-to-End ML Pipeline", "Model Deployment with Flask", "Docker Containerization", "Portfolio Website & GitHub", "Capstone — Movie Recommendation System"]
+      }
+    ]
+  },
+  "Software Engineer": {
+    "title": "Software Engineer",
+    "duration": "9 Months",
+    "totalTasks": 44,
+    "phases": [
+      {
+        "month": 1,
+        "title": "Programming Fundamentals",
+        "topics": ["Python or JavaScript Basics", "Variables, Loops, Functions", "Object-Oriented Programming", "Mini Project — Calculator App"]
+      },
+      {
+        "month": 2,
+        "title": "Data Structures",
+        "topics": ["Arrays & Strings", "Linked Lists & Stacks", "Queues & Hash Maps", "Trees & Graphs Intro", "Practice — 30 LeetCode Easy Problems"]
+      },
+      {
+        "month": 3,
+        "title": "Algorithms",
+        "topics": ["Sorting & Searching", "Recursion & Dynamic Programming", "Greedy Algorithms", "Practice — 25 LeetCode Medium Problems"]
+      },
+      {
+        "month": 4,
+        "title": "Web Development Basics",
+        "topics": ["HTML5 & CSS3", "JavaScript DOM Manipulation", "React.js Fundamentals", "Responsive Design", "Project — Portfolio Website"]
+      },
+      {
+        "month": 5,
+        "title": "Backend Development",
+        "topics": ["Node.js & Express", "REST API Design", "Authentication & JWT", "Error Handling & Middleware", "Project — Task Management API"]
+      },
+      {
+        "month": 6,
+        "title": "Databases",
+        "topics": ["SQL Fundamentals (PostgreSQL)", "NoSQL with MongoDB", "ORM (Prisma / Mongoose)", "Database Design Patterns", "Project — Blog Platform"]
+      },
+      {
+        "month": 7,
+        "title": "System Design",
+        "topics": ["Scalability Fundamentals", "Load Balancing & Caching", "Message Queues", "Microservices Architecture", "Case Study — Design URL Shortener"]
+      },
+      {
+        "month": 8,
+        "title": "DevOps & Deployment",
+        "topics": ["Git Advanced Workflows", "Docker & Containers", "CI/CD Pipelines", "Cloud Basics (AWS/GCP)", "Project — Deploy Full-Stack App"]
+      },
+      {
+        "month": 9,
+        "title": "Portfolio & Interview Prep",
+        "topics": ["Resume & GitHub Polish", "Behavioral Interview Prep", "System Design Interview Practice", "Mock Interviews", "Capstone — Full-Stack SaaS App"]
+      }
+    ]
+  },
+  "UI UX Designer": {
+    "title": "UI UX Designer",
+    "duration": "6 Months",
+    "totalTasks": 32,
+    "phases": [
+      {
+        "month": 1,
+        "title": "Design Principles",
+        "topics": ["Color Theory & Typography", "Layout & Composition", "Visual Hierarchy", "Gestalt Principles", "Exercise — Redesign a Landing Page"]
+      },
+      {
+        "month": 2,
+        "title": "Figma Mastery",
+        "topics": ["Figma Interface & Tools", "Components & Auto Layout", "Prototyping & Interactions", "Design Tokens", "Project — Mobile App Mockup"]
+      },
+      {
+        "month": 3,
+        "title": "UX Research",
+        "topics": ["User Interviews & Surveys", "Persona Creation", "User Journey Mapping", "Usability Testing", "Project — Research Report"]
+      },
+      {
+        "month": 4,
+        "title": "Interaction Design",
+        "topics": ["Micro-interactions", "Motion Design Principles", "Accessibility (WCAG)", "Information Architecture", "Project — Interactive Prototype"]
+      },
+      {
+        "month": 5,
+        "title": "Design Systems",
+        "topics": ["Component Libraries", "Token-based Theming", "Documentation Standards", "Handoff to Developers", "Project — Build a Design System"]
+      },
+      {
+        "month": 6,
+        "title": "Portfolio & Career",
+        "topics": ["Case Study Writing", "Portfolio Website", "Dribbble & Behance Profiles", "Interview Preparation", "Capstone — End-to-End App Design"]
+      }
+    ]
+  },
+  "Doctor": {
+    "title": "Doctor (NEET Preparation)",
+    "duration": "12 Months",
+    "totalTasks": 52,
+    "phases": [
+      {
+        "month": 1,
+        "title": "Physics — Mechanics",
+        "topics": ["Kinematics & Laws of Motion", "Work, Energy & Power", "System of Particles", "Practice — 200 MCQs"]
+      },
+      {
+        "month": 2,
+        "title": "Chemistry — Physical Chemistry I",
+        "topics": ["Atomic Structure", "Chemical Bonding", "States of Matter", "Thermodynamics", "Practice — 200 MCQs"]
+      },
+      {
+        "month": 3,
+        "title": "Biology — Cell Biology",
+        "topics": ["Cell Structure & Function", "Cell Division", "Biomolecules", "Transport in Plants", "Practice — 200 MCQs"]
+      },
+      {
+        "month": 4,
+        "title": "Physics — Electrostatics & Current",
+        "topics": ["Electric Charges & Fields", "Electrostatic Potential", "Current Electricity", "Practice — 200 MCQs"]
+      },
+      {
+        "month": 5,
+        "title": "Chemistry — Organic Chemistry I",
+        "topics": ["Basic Concepts of Organic", "Hydrocarbons", "Haloalkanes", "Practice — 200 MCQs"]
+      },
+      {
+        "month": 6,
+        "title": "Biology — Human Physiology",
+        "topics": ["Digestion & Absorption", "Breathing & Exchange", "Body Fluids & Circulation", "Neural Control", "Practice — 200 MCQs"]
+      },
+      {
+        "month": 7,
+        "title": "Full Syllabus Revision I",
+        "topics": ["Physics Chapters 1–8", "Chemistry Chapters 1–8", "Biology Chapters 1–8", "Mock Test Series Start"]
+      },
+      {
+        "month": 8,
+        "title": "Advanced Topics",
+        "topics": ["Optics & Modern Physics", "Inorganic Chemistry", "Genetics & Evolution", "Practice — 300 MCQs"]
+      },
+      {
+        "month": 9,
+        "title": "Full Syllabus Revision II",
+        "topics": ["Weak Area Analysis", "Targeted Practice", "Previous Year Papers (5 Years)", "Mock Test — Weekly"]
+      }
+    ]
+  },
+  "IAS Officer": {
+    "title": "IAS Officer (UPSC Preparation)",
+    "duration": "12 Months",
+    "totalTasks": 48,
+    "phases": [
+      {
+        "month": 1,
+        "title": "NCERT Foundation",
+        "topics": ["History (Class 6–12)", "Geography (Class 6–12)", "Polity (Class 6–12)", "Daily Current Affairs Start"]
+      },
+      {
+        "month": 2,
+        "title": "Indian Polity & Governance",
+        "topics": ["Constitution of India", "Parliament & State Legislature", "Judiciary & Amendments", "Practice — 200 MCQs"]
+      },
+      {
+        "month": 3,
+        "title": "Indian & World Geography",
+        "topics": ["Physical Geography", "Indian Geography", "World Geography", "Map Marking Practice"]
+      },
+      {
+        "month": 4,
+        "title": "Indian Economy",
+        "topics": ["Planning & Economic Reforms", "Banking & Finance", "Budget & Fiscal Policy", "Current Economic Issues"]
+      },
+      {
+        "month": 5,
+        "title": "History & Culture",
+        "topics": ["Ancient India", "Medieval India", "Modern India & Freedom Movement", "Art & Culture"]
+      },
+      {
+        "month": 6,
+        "title": "Science & Technology + Environment",
+        "topics": ["Basic Science for UPSC", "Space & Defense Technology", "Environment & Ecology", "Biodiversity & Climate Change"]
+      },
+      {
+        "month": 7,
+        "title": "CSAT Preparation",
+        "topics": ["Reading Comprehension", "Logical Reasoning", "Data Interpretation", "Decision Making", "Practice — 10 CSAT Papers"]
+      },
+      {
+        "month": 8,
+        "title": "Answer Writing & Mains Prep",
+        "topics": ["Essay Writing Practice", "GS Paper I–IV Structure", "Ethics Case Studies", "Daily Answer Writing (3 per day)"]
+      },
+      {
+        "month": 9,
+        "title": "Revision & Mock Tests",
+        "topics": ["Full Syllabus Revision", "Prelims Mock Tests (Weekly)", "Previous Year Analysis", "Current Affairs Compilation"]
+      }
+    ]
+  },
+  "Entrepreneur": {
+    "title": "Entrepreneur",
+    "duration": "6 Months",
+    "totalTasks": 30,
+    "phases": [
+      {
+        "month": 1,
+        "title": "Idea Validation",
+        "topics": ["Problem Identification", "Market Research & TAM/SAM/SOM", "Customer Interviews (20+)", "Competitive Analysis", "Lean Canvas Creation"]
+      },
+      {
+        "month": 2,
+        "title": "MVP Development",
+        "topics": ["Feature Prioritization", "No-Code / Low-Code Tools", "Landing Page & Waitlist", "First 50 Signups", "Iterate Based on Feedback"]
+      },
+      {
+        "month": 3,
+        "title": "Business Model & Finance",
+        "topics": ["Revenue Model Design", "Unit Economics", "Financial Projections (3 Year)", "Legal Structure (LLC/Pvt Ltd)", "Accounting Basics"]
+      },
+      {
+        "month": 4,
+        "title": "Growth & Marketing",
+        "topics": ["Content Marketing Strategy", "Social Media Playbook", "SEO Fundamentals", "Paid Ads (Google/Meta)", "Email Marketing Setup"]
+      },
+      {
+        "month": 5,
+        "title": "Fundraising",
+        "topics": ["Pitch Deck Creation", "Investor Research & Outreach", "Term Sheets & Valuation", "Accelerator Applications", "Practice Pitches (10+)"]
+      },
+      {
+        "month": 6,
+        "title": "Scale & Operations",
+        "topics": ["Hiring First Team Members", "Product Roadmap v2", "Customer Success Process", "Metrics Dashboard", "Capstone — Demo Day Pitch"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ml-engineer",
+    "title": "Machine Learning Engineer",
+    "category": "AI Core",
+    "duration": "9 Months",
+    "difficulty": "Intermediate",
+    "hiringReadiness": 94,
+    "projectCount": 6,
+    "skills": ["Python", "TensorFlow", "Scikit-Learn", "FastAPI", "Docker", "Linear Algebra"],
+    "outcome": "Deploys neural networks, computer vision, & recommendation microservices to production cloud endpoints.",
+    "sampleMilestones": ["CS & Python Foundations", "Linear Algebra & Calculus", "Scikit-Learn Regression", "Neural Networks & CNNs", "FastAPI & MLOps"]
+  },
+  {
+    "id": "ai-engineer",
+    "title": "AI Engineer",
+    "category": "Generative AI",
+    "duration": "6 Months",
+    "difficulty": "Intermediate",
+    "hiringReadiness": 92,
+    "projectCount": 5,
+    "skills": ["LLM APIs", "LangChain", "Vector DBs (Pinecone/Chroma)", "RAG Architecture", "Python", "TypeScript"],
+    "outcome": "Architects autonomous multi-agent software, RAG search engines, & custom fine-tuned LLM agents.",
+    "sampleMilestones": ["Python & Async Execution", "Prompt Engineering & Function Calling", "Vector Indexing & RAG", "Multi-Agent Frameworks", "Production Serving"]
+  },
+  {
+    "id": "full-stack",
+    "title": "Full Stack Developer",
+    "category": "Web Systems",
+    "duration": "6 Months",
+    "difficulty": "Beginner / Intermediate",
+    "hiringReadiness": 90,
+    "projectCount": 7,
+    "skills": ["TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "Tailwind CSS"],
+    "outcome": "Ships scalable web applications with server-side rendering, real-time WebSockets, & relational databases.",
+    "sampleMilestones": ["Modern JS & DOM Manipulation", "React Hooks & State", "Next.js App Router", "Node & Express REST APIs", "PostgreSQL & Prisma"]
+  },
+  {
+    "id": "frontend-dev",
+    "title": "Frontend Developer",
+    "category": "UI Engineering",
+    "duration": "4 Months",
+    "difficulty": "Beginner",
+    "hiringReadiness": 88,
+    "projectCount": 5,
+    "skills": ["HTML5/CSS3", "JavaScript (ES6+)", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    "outcome": "Builds pixel-perfect, accessible, and high-performance interactive web dashboards and design systems.",
+    "sampleMilestones": ["HTML5 & CSS Grid Layouts", "JavaScript ES6 Async/Await", "React Component Patterns", "Tailwind CSS Design Systems", "State Management & Performance"]
+  },
+  {
+    "id": "backend-dev",
+    "title": "Backend Developer",
+    "category": "Systems Architecture",
+    "duration": "6 Months",
+    "difficulty": "Intermediate",
+    "hiringReadiness": 91,
+    "projectCount": 6,
+    "skills": ["Node.js / Python / Go", "PostgreSQL & Redis", "GraphQL & REST", "Microservices", "Docker"],
+    "outcome": "Engineers high-throughput API endpoints, database indexing, caching strategies, and authentication systems.",
+    "sampleMilestones": ["Data Structures & Algorithms", "Relational Database Design & SQL", "REST & GraphQL API Architecture", "Caching with Redis", "Containerization & CI/CD"]
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "category": "Data & Analytics",
+    "duration": "8 Months",
+    "difficulty": "Intermediate",
+    "hiringReadiness": 89,
+    "projectCount": 5,
+    "skills": ["Python", "Pandas & NumPy", "Statistics & Probability", "SQL", "Plotly & Seaborn", "Scikit-Learn"],
+    "outcome": "Extracts actionable executive insights, builds predictive statistical models, & designs A/B experimentation frameworks.",
+    "sampleMilestones": ["Statistical Distributions & Hypothesis Testing", "SQL Advanced Analytics", "Pandas Data Wrangling", "Exploratory Data Analysis", "Predictive Machine Learning"]
+  },
+  {
+    "id": "devops-engineer",
+    "title": "DevOps Engineer",
+    "category": "Infrastructure",
+    "duration": "7 Months",
+    "difficulty": "Intermediate / Advanced",
+    "hiringReadiness": 93,
+    "projectCount": 6,
+    "skills": ["Linux / Bash", "Docker & Kubernetes", "Terraform", "GitHub Actions", "AWS / GCP", "Prometheus"],
+    "outcome": "Automates CI/CD deployment pipelines, manages Kubernetes clusters, and guarantees 99.99% system uptime.",
+    "sampleMilestones": ["Linux Administration & Shell Scripting", "Docker Packaging & Networking", "Kubernetes Cluster Management", "Infrastructure as Code (Terraform)", "CI/CD & Monitoring"]
+  },
+  {
+    "id": "cloud-engineer",
+    "title": "Cloud Engineer",
+    "category": "Infrastructure",
+    "duration": "6 Months",
+    "difficulty": "Intermediate",
+    "hiringReadiness": 90,
+    "projectCount": 5,
+    "skills": ["AWS / Azure / GCP", "Terraform", "Cloud Networking (VPC)", "Serverless (Lambda)", "IAM & Security"],
+    "outcome": "Architects fault-tolerant, cost-optimized cloud infrastructure & multi-region serverless applications.",
+    "sampleMilestones": ["Cloud Core Services (Compute, Storage, Database)", "VPC Networking & Security Groups", "Serverless Architecture", "Infrastructure as Code", "Cost Optimization & Compliance"]
+  },
+  {
+    "id": "cyber-security",
+    "title": "Cyber Security Engineer",
+    "category": "Security",
+    "duration": "8 Months",
+    "difficulty": "Intermediate / Advanced",
+    "hiringReadiness": 87,
+    "projectCount": 5,
+    "skills": ["Network Security", "Ethical Hacking", "Cryptography", "Python / Bash", "SIEM (Splunk)", "OWASP"],
+    "outcome": "Identifies system vulnerabilities, conducts penetration testing, and implements zero-trust security postures.",
+    "sampleMilestones": ["Networking Protocols & Packet Analysis", "Web Application Vulnerabilities (OWASP Top 10)", "Cryptography & PKI", "Penetration Testing Tools", "Incident Response & SIEM"]
+  },
+  {
+    "id": "uiux-designer",
+    "title": "UI/UX Designer",
+    "category": "Design & Product",
+    "duration": "5 Months",
+    "difficulty": "Beginner",
+    "hiringReadiness": 88,
+    "projectCount": 4,
+    "skills": ["Figma", "User Research", "Wireframing", "Design Systems", "Prototyping", "Usability Testing"],
+    "outcome": "Designs user-centered digital products, comprehensive component design systems, and high-fidelity prototypes.",
+    "sampleMilestones": ["User Research & Persona Definition", "Information Architecture & Wireframing", "Design Systems & Figma Tokens", "Interactive Prototyping", "Usability Testing & Handoff"]
+  }
+]

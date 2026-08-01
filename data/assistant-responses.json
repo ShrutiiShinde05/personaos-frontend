@@ -1,0 +1,29 @@
+{
+  "patterns": [
+    {
+      "keywords": ["study today", "today", "what should", "today's task"],
+      "response": "Based on your current roadmap position, here is today's focus:\n\n→ MORNING (2 hrs): Continue with your current module's video lecture. Take notes on key concepts.\n\n→ AFTERNOON (1 hr): Practice exercises from the current chapter. Aim for 10 problems.\n\n→ EVENING (30 min): Review today's notes. Write a 3-sentence summary of what you learned.\n\nConsistency beats intensity. Complete today's block and your plan stays on track."
+    },
+    {
+      "keywords": ["youtube", "video", "recommend video", "watch"],
+      "response": "Here are my top video picks for your current phase:\n\n01 — freeCodeCamp (YouTube)\nFull course videos, zero fluff. Best for building foundations.\n\n02 — Corey Schafer (YouTube)\nShort, focused tutorials. Great for specific concepts.\n\n03 — 3Blue1Brown (YouTube)\nVisual explanations for math and theory. Watch when concepts feel abstract.\n\n04 — Traversy Media (YouTube)\nProject-based crash courses. Good for weekend builds.\n\nStart with the first one relevant to your current month's topic."
+    },
+    {
+      "keywords": ["explain", "what is", "how does", "tell me about", "python"],
+      "response": "I can give you a quick overview:\n\nPython is a high-level, interpreted programming language designed for readability. It uses indentation instead of braces, which enforces clean code structure.\n\nKey concepts to understand first:\n→ Variables store data (strings, numbers, lists)\n→ Functions group reusable logic\n→ Libraries extend what Python can do (NumPy for math, Pandas for data)\n\nPython is the dominant language in ML, data science, and automation. Your roadmap starts here for a reason — nearly every tool you will use later has a Python API.\n\nWant me to recommend a specific resource for getting started?"
+    },
+    {
+      "keywords": ["stuck", "help", "confused", "don't understand", "hard"],
+      "response": "It is completely normal to feel stuck. Here is what I recommend:\n\n01 — Step back. Re-read (or re-watch) the material from ONE section before where you are stuck.\n\n02 — Isolate the problem. Write down exactly what you do not understand in one sentence.\n\n03 — Try the 20-minute rule. Spend 20 focused minutes trying to solve it before seeking help.\n\n04 — Use these resources:\n→ Stack Overflow (search, do not post yet)\n→ The documentation of whatever library or tool you are using\n→ YouTube search: '[concept] explained simply'\n\n05 — If still stuck after 40 minutes, move to the next topic. Come back to it tomorrow with fresh eyes.\n\nYou are not behind. Struggle is where learning happens."
+    },
+    {
+      "keywords": ["suggest", "task", "assignment", "practice"],
+      "response": "Here are practice tasks calibrated to your level:\n\n→ EASY (30 min): Write a program that takes user input and performs 3 operations on it.\n\n→ MEDIUM (1 hr): Build a small utility tool related to your current module topic.\n\n→ CHALLENGE (2 hrs): Pick an open-source project in your domain. Read the README, clone it, and run it locally. Understand the folder structure.\n\nThe key is to BUILD something every day, even if it is small. Reading without building creates an illusion of progress."
+    },
+    {
+      "keywords": ["motivation", "tired", "burnout", "give up", "quit"],
+      "response": "I hear you. Here is what the data says:\n\n→ 73% of learners who complete Month 1 finish the entire roadmap.\n→ The hardest week is always Week 2–3 of Month 1. You are in the toughest stretch.\n→ Every expert was once a beginner who did not quit.\n\nTactical advice:\n01 — Reduce today's session to just 20 minutes. Start the timer and just begin.\n02 — Skip the hard part. Do something easy and fun from the roadmap.\n03 — Watch a career video about someone who achieved what you want.\n\nYou built this plan for a reason. The plan adapts to you. Take a half-day if you need it — PersonaOS will re-sequence. You will not fall behind."
+    }
+  ],
+  "fallback": "I understand your question. While I am a demo assistant with predefined responses, here is what I suggest:\n\n→ Check your current roadmap phase for the most relevant next step.\n→ Focus on completing today's scheduled block first.\n→ If you need specific help, try asking about: study tasks, video recommendations, or what to do when stuck.\n\nI am here to keep you on track."
+}

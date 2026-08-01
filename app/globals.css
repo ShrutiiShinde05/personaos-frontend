@@ -1,0 +1,365 @@
+/* ── PersonaOS Blueprint Landing ── */
+
+/* ── Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Barlow:wght@400;500&display=swap');
+
+/* ── Design Tokens ── */
+:root {
+  --ground: #f2f2f3;
+  --ink: #1d1f20;
+  --accent: #5980a6;
+  --hairline: rgba(29, 31, 32, 0.16);
+  --mark-color: rgba(29, 31, 32, 0.34);
+  --mark-font: 14px;
+}
+
+/* ── Reset ── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ── Focus rings: 2px solid accent, offset 2px ── */
+*:focus-visible {
+  outline: 2px solid var(--accent) !important;
+  outline-offset: 2px !important;
+}
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ── Base ── */
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--ground);
+  line-height: 1.55;
+}
+
+/* ── Typography ── */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  line-height: 0.96;
+  letter-spacing: -0.01em;
+}
+
+/* ── Labels ── */
+.label {
+  font-family: 'Barlow', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--accent);
+}
+
+.label-muted {
+  font-family: 'Barlow', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: rgba(29, 31, 32, 0.45);
+}
+
+/* ═══════════════════════════════════════
+   BLUEPRINT FRAME — Registration Marks
+   ═══════════════════════════════════════ */
+
+.bp-frame {
+  position: relative;
+  border: 1px solid var(--hairline);
+  background: transparent;
+  border-radius: 0;
+  overflow: visible;
+}
+
+/* ── Shared mark styles ── */
+.bp-frame::before,
+.bp-frame::after,
+.bp-frame > .bp-marks::before,
+.bp-frame > .bp-marks::after {
+  content: '+';
+  position: absolute;
+  font-family: 'Barlow', sans-serif;
+  font-size: var(--mark-font);
+  font-weight: 400;
+  color: var(--mark-color);
+  line-height: 1;
+  width: auto;
+  height: auto;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Top-left mark */
+.bp-frame::before {
+  top: -6px;
+  left: -6px;
+  transform: translate(-50%, -50%);
+}
+
+/* Top-right mark */
+.bp-frame::after {
+  top: -6px;
+  left: calc(100% + 6px);
+  transform: translate(-50%, -50%);
+}
+
+/* Inner span for bottom marks */
+.bp-frame > .bp-marks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Bottom-left mark */
+.bp-frame > .bp-marks::before {
+  top: calc(100% + 6px);
+  left: -6px;
+  transform: translate(-50%, -50%);
+}
+
+/* Bottom-right mark */
+.bp-frame > .bp-marks::after {
+  top: calc(100% + 6px);
+  left: calc(100% + 6px);
+  transform: translate(-50%, -50%);
+}
+
+/* ═══════════════════════════════════════
+   MODULAR GRID BACKGROUND
+   ═══════════════════════════════════════ */
+
+.grid-bg {
+  background-image:
+    linear-gradient(90deg, var(--hairline) 1px, transparent 1px),
+    linear-gradient(180deg, var(--hairline) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+/* ═══════════════════════════════════════
+   ACCENT BUTTON (sole filled surface)
+   ═══════════════════════════════════════ */
+
+.btn-accent {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 0;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+}
+
+.btn-accent:hover {
+  background: #4a6f94;
+}
+
+/* ═══════════════════════════════════════
+   HAIRLINE RULES
+   ═══════════════════════════════════════ */
+
+.hairline-b { border-bottom: 1px solid var(--hairline); }
+.hairline-t { border-top: 1px solid var(--hairline); }
+
+/* ═══════════════════════════════════════
+   SPEC TABLE
+   ═══════════════════════════════════════ */
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.spec-table tr {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.spec-table tr:first-child {
+  border-top: 1px solid var(--hairline);
+}
+
+.spec-table td {
+  padding: 12px 0;
+  vertical-align: baseline;
+}
+
+.spec-table td:first-child {
+  font-family: 'Barlow', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: rgba(29, 31, 32, 0.45);
+  width: 100px;
+  padding-right: 20px;
+}
+
+.spec-table td:last-child {
+  font-family: 'Barlow', sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+/* ═══════════════════════════════════════
+   OVERSIZED NUMERAL
+   ═══════════════════════════════════════ */
+
+.big-numeral {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 600;
+  font-size: 140px;
+  line-height: 0.85;
+  color: var(--accent);
+  letter-spacing: -0.03em;
+}
+
+/* ═══════════════════════════════════════
+   INLINE INPUT
+   ═══════════════════════════════════════ */
+
+.input-inline {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  font-family: 'Barlow', sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.input-inline::placeholder {
+  color: rgba(29, 31, 32, 0.35);
+  font-style: italic;
+}
+
+/* ═══════════════════════════════════════
+   NAV
+   ═══════════════════════════════════════ */
+
+.nav-link {
+  font-family: 'Barlow', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.nav-link:hover {
+  color: var(--accent);
+}
+
+/* ═══════════════════════════════════════
+   FIGURE CAPTION
+   ═══════════════════════════════════════ */
+
+.fig-caption {
+  font-family: 'Barlow', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: rgba(29, 31, 32, 0.45);
+  margin-top: 16px;
+}
+
+/* ═══════════════════════════════════════
+   HERO REVEAL (single subtle animation)
+   ═══════════════════════════════════════ */
+
+@keyframes hero-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-animate {
+  animation: hero-reveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-animate-delay {
+  animation: hero-reveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+.hero-animate-delay-2 {
+  animation: hero-reveal 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.24s both;
+}
+
+/* ═══════════════════════════════════════
+   SELECTION & SCROLLBAR
+   ═══════════════════════════════════════ */
+
+::selection {
+  background: rgba(89, 128, 166, 0.18);
+  color: var(--ink);
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--ground); }
+::-webkit-scrollbar-thumb { background: rgba(29, 31, 32, 0.18); }
+
+/* ═══════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════ */
+
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr !important;
+    gap: 48px !important;
+  }
+  .hero-divider { display: none !important; }
+  .hero-left { padding-right: 0 !important; }
+  .hero-right { padding-left: 0 !important; }
+  .capabilities-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-grid h1 { font-size: 44px !important; }
+  .big-numeral { font-size: 96px !important; }
+  .capabilities-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .section-head { flex-direction: column !important; gap: 8px !important; }
+  .page-wrap { padding-left: 24px !important; padding-right: 24px !important; }
+  .nav-desktop { display: none !important; }
+  .nav-mobile-toggle { display: flex !important; }
+}
+
+@media (min-width: 601px) {
+  .nav-mobile-toggle { display: none !important; }
+}

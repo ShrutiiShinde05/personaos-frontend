@@ -1,0 +1,92 @@
+{
+  "greeting": "Hello 👋\nI'm Persona, your AI Growth Coach.\nI'll understand your current level and your future goal before creating your personalized roadmap.",
+  "questions": [
+    {
+      "id": 1,
+      "text": "What is your dream goal?",
+      "type": "single",
+      "options": [
+        "Machine Learning Engineer",
+        "Software Engineer",
+        "Doctor",
+        "IAS Officer",
+        "UI UX Designer",
+        "Entrepreneur"
+      ]
+    },
+    {
+      "id": 2,
+      "text": "What is your current level?",
+      "type": "single",
+      "options": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ]
+    },
+    {
+      "id": 3,
+      "text": "How many hours can you study daily?",
+      "type": "single",
+      "options": [
+        "1 hour",
+        "2 hours",
+        "3 hours",
+        "4+ hours"
+      ]
+    },
+    {
+      "id": 4,
+      "text": "When do you want to achieve your goal?",
+      "type": "single",
+      "options": [
+        "3 Months",
+        "6 Months",
+        "9 Months",
+        "1 Year"
+      ]
+    },
+    {
+      "id": 5,
+      "text": "What are your biggest challenges?",
+      "type": "single",
+      "options": [
+        "No consistency",
+        "Don't know where to start",
+        "Too many resources",
+        "No mentor"
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Preferred learning style?",
+      "type": "single",
+      "options": [
+        "Videos",
+        "Projects",
+        "Books",
+        "Courses"
+      ]
+    },
+    {
+      "id": 7,
+      "text": "What are your current skills?",
+      "type": "multi",
+      "options": [
+        "Python",
+        "JavaScript",
+        "HTML/CSS",
+        "SQL",
+        "Java",
+        "C++",
+        "React",
+        "Data Analysis",
+        "Statistics",
+        "Communication",
+        "Design Thinking",
+        "Problem Solving",
+        "None yet"
+      ]
+    }
+  ]
+}

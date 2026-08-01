@@ -1,0 +1,210 @@
+{
+  "Machine Learning Engineer": {
+    "userName": "Shruti",
+    "days": 180,
+    "heroSummary": "You have transformed into a Machine Learning Engineer capable of designing, training, and deploying production-ready AI models to production.",
+    "subheading": "Generated from Goal: Machine Learning Engineer · Study Pace: 2.5 hrs/day · Consistency: 94% · AI Adaptation: 12 Adjustments",
+    "timeline": [
+      {
+        "timeframe": "Today",
+        "title": "Self-Taught Python Coder",
+        "readiness": 42,
+        "confidence": 55,
+        "skills": ["Python Basics", "Git Basics"],
+        "projects": ["CLI Task Manager"],
+        "evolution": "Building baseline coding habits and daily study discipline."
+      },
+      {
+        "timeframe": "30 Days",
+        "title": "Data Processing Specialist",
+        "readiness": 65,
+        "confidence": 70,
+        "skills": ["NumPy Vectorization", "Pandas Data Wrangling", "Exploratory Data Analysis"],
+        "projects": ["COVID-19 Analytics Dashboard"],
+        "evolution": "Comfortable manipulating messy real-world datasets with Python."
+      },
+      {
+        "timeframe": "90 Days",
+        "title": "Classical ML Practitioner",
+        "readiness": 80,
+        "confidence": 82,
+        "skills": ["Scikit-Learn Pipelines", "Feature Engineering", "Regression & Classification"],
+        "projects": ["House Price Predictor", "Spam Detection API"],
+        "evolution": "Training and evaluating classical ML models with high cross-validation scores."
+      },
+      {
+        "timeframe": "180 Days",
+        "title": "Production Machine Learning Engineer",
+        "readiness": 94,
+        "confidence": 92,
+        "skills": ["Deep Learning (TensorFlow/Keras)", "CNNs & Computer Vision", "FastAPI Model Serving", "Docker Packaging"],
+        "projects": ["CIFAR-10 Image Classifier", "Movie Recommendation Engine"],
+        "evolution": "Capable of deploying trained neural networks as scalable microservices."
+      },
+      {
+        "timeframe": "365 Days",
+        "title": "Lead AI Systems Architect",
+        "readiness": 98,
+        "confidence": 96,
+        "skills": ["MLOps Pipelines", "LLM Fine-Tuning", "Vector Search Architecture", "Distributed Training"],
+        "projects": ["Autonomous Agent Operating System"],
+        "evolution": "Architecting multi-agent systems and enterprise AI pipelines."
+      }
+    ],
+    "resume": {
+      "name": "Shruti Shinde",
+      "title": "Machine Learning Engineer",
+      "email": "shruti@persona.ai",
+      "location": "San Francisco, CA / Remote",
+      "summary": "Applied ML Engineer with hands-on experience in Scikit-Learn, TensorFlow, and FastAPI model deployment. Proven track record of shipping end-to-end computer vision and recommendation microservices.",
+      "skills": ["Python", "TensorFlow", "Scikit-Learn", "FastAPI", "Docker", "Pandas", "NumPy", "SQL", "Git"],
+      "projects": [
+        { "name": "Movie Recommendation SaaS", "desc": "Hybrid collaborative filtering API deployed with FastAPI & Docker. Serves 10k daily requests with <50ms latency." },
+        { "name": "CIFAR-10 Image Classifier", "desc": "ResNet-backed CNN model achieving 94.2% accuracy on computer vision benchmark." },
+        { "name": "Spam Classifier REST API", "desc": "TF-IDF + Naive Bayes pipeline packaged as a production REST microservice." }
+      ],
+      "achievements": [
+        "Google Summer of Code 2026 Contributor",
+        "Top 5% Kaggle Competitor (Titanic & House Prices)",
+        "Global Agentic AI Hackathon Finalist"
+      ],
+      "github": "github.com/shruti-ml",
+      "portfolio": "shruti-ai.dev",
+      "resumeScore": 94,
+      "interviewReadiness": 91
+    },
+    "letter": [
+      "Dear Shruti,",
+      "Six months ago you chose intentional growth over passive scrolling.",
+      "Today, you have completed your 180-day Machine Learning roadmap.",
+      "You built production-ready neural networks and shipped REST microservices.",
+      "You became confident enough to participate in open-source sprints and apply for AI engineering roles.",
+      "The small 2.5-hour decisions you made every single day created the future you once imagined.",
+      "Keep growing.",
+      "— Your Future Self"
+    ],
+    "achievementsWall": [
+      { "id": "a1", "title": "First Project", "status": "Unlocked", "badge": "⚡", "desc": "Shipped CLI Task Manager to GitHub" },
+      { "id": "a2", "title": "30-Day Streak", "status": "Unlocked", "badge": "🔥", "desc": "30 consecutive days of focused study" },
+      { "id": "a3", "title": "Python Master", "status": "Unlocked", "badge": "🐍", "desc": "Mastered Data Structures & OOP" },
+      { "id": "a4", "title": "ML Foundations", "status": "Unlocked", "badge": "🧠", "desc": "Built & evaluated Scikit-Learn models" },
+      { "id": "a5", "title": "Portfolio Ready", "status": "Unlocked", "badge": "🌐", "desc": "Deployed 3 live production web services" },
+      { "id": "a6", "title": "Interview Ready", "status": "Future", "badge": "🚀", "desc": "Mock interview score above 90%" }
+    ],
+    "targetProbability": {
+      "overall": 91,
+      "factors": [
+        { "label": "Consistency Rate", "val": 94 },
+        { "label": "Study Hours Logged", "val": 88 },
+        { "label": "Roadmap Completion", "val": 92 },
+        { "label": "Completed Projects", "val": 90 },
+        { "label": "Opportunity Participation", "val": 85 }
+      ]
+    },
+    "identityRing": {
+      "current": "Self-Taught Python Coder",
+      "future": "Lead Machine Learning Architect",
+      "growthScore": 94,
+      "consistencyScore": 96,
+      "disciplineScore": 92,
+      "confidenceScore": 91
+    },
+    "portfolioGrowth": [
+      { "item": "CLI Task Manager", "type": "Project 1", "date": "Month 1", "strength": 30 },
+      { "item": "COVID-19 Analytics", "type": "Project 2", "date": "Month 2", "strength": 50 },
+      { "item": "Global AI Hackathon", "type": "Hackathon", "date": "Month 3", "strength": 70 },
+      { "item": "Scikit-Learn Contributor", "type": "Open Source", "date": "Month 4", "strength": 82 },
+      { "item": "AI Startup Fellowship", "type": "Internship", "date": "Month 5", "strength": 90 },
+      { "item": "NeurIPS Workshop Paper", "type": "Research", "date": "Month 6", "strength": 96 }
+    ],
+    "recruiterReadiness": {
+      "overallHiringReadiness": 92,
+      "metrics": [
+        { "name": "Resume Strength", "score": 94 },
+        { "name": "GitHub Activity & Repos", "score": 90 },
+        { "name": "Project Architecture Quality", "score": 95 },
+        { "name": "Interview Technical Confidence", "score": 88 },
+        { "name": "System Design Communication", "score": 91 }
+      ]
+    }
+  },
+  "Software Engineer": {
+    "userName": "Shruti",
+    "days": 180,
+    "heroSummary": "You have transformed into a Full-Stack Software Engineer capable of building high-concurrency web platforms and microservices.",
+    "subheading": "Generated from Goal: Software Engineer · Study Pace: 2.5 hrs/day · Consistency: 92% · AI Adaptation: 10 Adjustments",
+    "timeline": [
+      { "timeframe": "Today", "title": "JavaScript Beginner", "readiness": 40, "confidence": 50, "skills": ["HTML/CSS", "JS Syntax"], "projects": ["Portfolio Site"], "evolution": "Mastering web programming fundamentals." },
+      { "timeframe": "30 Days", "title": "Frontend Developer", "readiness": 65, "confidence": 72, "skills": ["React", "TypeScript", "Tailwind"], "projects": ["E-Commerce UI"], "evolution": "Building interactive single page apps." },
+      { "timeframe": "90 Days", "title": "Full-Stack Developer", "readiness": 82, "confidence": 85, "skills": ["Node.js", "Express", "PostgreSQL"], "projects": ["Task SaaS Platform"], "evolution": "Connecting REST APIs to relational databases." },
+      { "timeframe": "180 Days", "title": "Software Engineer", "readiness": 93, "confidence": 91, "skills": ["Next.js", "Docker", "System Design"], "projects": ["High-Scale Chat App"], "evolution": "Architecting resilient distributed web systems." }
+    ],
+    "resume": {
+      "name": "Shruti Shinde",
+      "title": "Full-Stack Software Engineer",
+      "email": "shruti@persona.ai",
+      "location": "Remote",
+      "summary": "Software Engineer specializing in React, Next.js, and Node.js microservices.",
+      "skills": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "PostgreSQL", "Docker", "Git"],
+      "projects": [
+        { "name": "Realtime Chat SaaS", "desc": "WebSocket microservice serving 5,000 concurrent users." },
+        { "name": "E-Commerce Engine", "desc": "Next.js 14 App Router storefront with Stripe integration." }
+      ],
+      "achievements": ["Hackathon Winner 2026", "Open Source Core Maintainer"],
+      "github": "github.com/shruti-dev",
+      "portfolio": "shruti-web.dev",
+      "resumeScore": 92,
+      "interviewReadiness": 89
+    },
+    "letter": [
+      "Dear Shruti,",
+      "Six months ago you took your first step into software engineering.",
+      "Today, you build scalable distributed web platforms.",
+      "Be proud of every late night debugging session. It brought you here.",
+      "— Your Future Self"
+    ],
+    "achievementsWall": [
+      { "id": "a1", "title": "First Project", "status": "Unlocked", "badge": "⚡", "desc": "Shipped Portfolio Site" },
+      { "id": "a2", "title": "30-Day Streak", "status": "Unlocked", "badge": "🔥", "desc": "30 days of daily commits" },
+      { "id": "a3", "title": "React Master", "status": "Unlocked", "badge": "⚛️", "desc": "Mastered Hooks & State" },
+      { "id": "a4", "title": "Backend Ready", "status": "Unlocked", "badge": "🟢", "desc": "Built Node.js REST APIs" },
+      { "id": "a5", "title": "Full-Stack Pro", "status": "Unlocked", "badge": "🌐", "desc": "Shipped Next.js Production SaaS" },
+      { "id": "a6", "title": "Interview Ready", "status": "Future", "badge": "🚀", "desc": "LeetCode Medium Proficiency" }
+    ],
+    "targetProbability": {
+      "overall": 90,
+      "factors": [
+        { "label": "Consistency Rate", "val": 92 },
+        { "label": "Study Hours Logged", "val": 86 },
+        { "label": "Roadmap Completion", "val": 90 },
+        { "label": "Completed Projects", "val": 94 },
+        { "label": "Opportunity Participation", "val": 88 }
+      ]
+    },
+    "identityRing": {
+      "current": "JavaScript Beginner",
+      "future": "Full-Stack Software Engineer",
+      "growthScore": 92,
+      "consistencyScore": 94,
+      "disciplineScore": 90,
+      "confidenceScore": 89
+    },
+    "portfolioGrowth": [
+      { "item": "Portfolio Site", "type": "Project 1", "date": "Month 1", "strength": 35 },
+      { "item": "E-Commerce App", "type": "Project 2", "date": "Month 2", "strength": 55 },
+      { "item": "Web3 Hackathon", "type": "Hackathon", "date": "Month 3", "strength": 72 },
+      { "item": "Next.js Contributor", "type": "Open Source", "date": "Month 4", "strength": 84 },
+      { "item": "Frontend Fellowship", "type": "Internship", "date": "Month 5", "strength": 91 }
+    ],
+    "recruiterReadiness": {
+      "overallHiringReadiness": 90,
+      "metrics": [
+        { "name": "Resume Strength", "score": 92 },
+        { "name": "GitHub Activity & Repos", "score": 95 },
+        { "name": "Project Architecture Quality", "score": 90 },
+        { "name": "Interview Technical Confidence", "score": 86 },
+        { "name": "System Design Communication", "score": 88 }
+      ]
+    }
+  }
+}

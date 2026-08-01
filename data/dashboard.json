@@ -1,0 +1,516 @@
+{
+  "user": {
+    "name": "Shruti",
+    "avatar": "S",
+    "role": "Machine Learning Engineer",
+    "aiStatus": "Learning",
+    "streakDays": 7,
+    "readinessScore": 78,
+    "currentGoal": "Become ML Engineer in 9 Months",
+    "currentIdentity": "Self-Taught Python Coder",
+    "futureIdentity": "Lead Machine Learning Architect",
+    "currentLevel": "Beginner",
+    "targetLevel": "Senior ML Engineer",
+    "learningStyle": "Interactive Projects & Visual Math",
+    "studyHours": "2.5 Hours/Day",
+    "targetDate": "September 15, 2026",
+    "confidenceScore": 84
+  },
+  "analytics": [
+    { "id": "readiness", "label": "Readiness Score", "value": 78, "unit": "%", "change": "+5% this week", "trend": "up" },
+    { "id": "consistency", "label": "Consistency Score", "value": 94, "unit": "%", "change": "+12% overall", "trend": "up" },
+    { "id": "focus", "label": "Focus Score", "value": 88, "unit": "%", "change": "+8% this week", "trend": "up" },
+    { "id": "discipline", "label": "Discipline Score", "value": 91, "unit": "%", "change": "+4% this week", "trend": "up" },
+    { "id": "knowledge", "label": "Knowledge Score", "value": 72, "unit": "%", "change": "+15% this month", "trend": "up" },
+    { "id": "momentum", "label": "Momentum Score", "value": 86, "unit": "%", "change": "+9% overall", "trend": "up" }
+  ],
+  "skills": [
+    { "name": "Python", "progress": 72, "category": "Core" },
+    { "name": "Machine Learning", "progress": 45, "category": "AI Core" },
+    { "name": "Deep Learning", "progress": 20, "category": "AI Advanced" },
+    { "name": "Statistics & Math", "progress": 65, "category": "Foundations" },
+    { "name": "SQL & Databases", "progress": 80, "category": "Data Engineering" },
+    { "name": "Git & DevOps", "progress": 60, "category": "Tooling" },
+    { "name": "Communication", "progress": 70, "category": "Soft Skills" }
+  ],
+  "timeline": [
+    {
+      "month": 1,
+      "title": "Python & CS Foundations",
+      "hours": "75 hrs",
+      "difficulty": "Beginner",
+      "completion": 100,
+      "topics": ["Variables & Data Types", "Control Flow & Functions", "OOP Principles", "File I/O & Exception Handling"],
+      "projects": ["CLI Task Automation", "File Organizer Tool"],
+      "aiNotes": "Completed 4 days early. Demonstrated high retention in function modularization."
+    },
+    {
+      "month": 2,
+      "title": "Mathematics for Machine Learning",
+      "hours": "80 hrs",
+      "difficulty": "Intermediate",
+      "completion": 75,
+      "topics": ["Linear Algebra & Matrix Operations", "Multivariate Calculus & Gradients", "Probability Distributions", "Hypothesis Testing"],
+      "projects": ["Matrix Library from Scratch", "Statistical Data Profiler"],
+      "aiNotes": "Pace increased. Recommended 3Blue1Brown visual series for Eigenvectors."
+    },
+    {
+      "month": 3,
+      "title": "Data Analysis & Visualization",
+      "hours": "70 hrs",
+      "difficulty": "Intermediate",
+      "completion": 40,
+      "topics": ["NumPy Vectorization", "Pandas Data Wrangling", "Exploratory Data Analysis", "Plotly & Seaborn Dashboards"],
+      "projects": ["COVID-19 Global Tracker", "Sales Analytics Dashboard"],
+      "aiNotes": "Currently active month. Focus on Pandas groupby and merging."
+    },
+    {
+      "month": 4,
+      "title": "Scikit-Learn & Classical ML",
+      "hours": "90 hrs",
+      "difficulty": "Intermediate",
+      "completion": 0,
+      "topics": ["Linear & Logistic Regression", "Decision Trees & Random Forests", "SVM & K-Means Clustering", "Model Evaluation Metrics"],
+      "projects": ["House Price Prediction", "Customer Churn Classifier"],
+      "aiNotes": "Prerequisite topics unlocked once Month 3 Pandas module reaches 80%."
+    },
+    {
+      "month": 5,
+      "title": "Deep Learning & Neural Networks",
+      "hours": "100 hrs",
+      "difficulty": "Advanced",
+      "completion": 0,
+      "topics": ["Perceptrons & Backpropagation", "TensorFlow & Keras Setup", "Convolutional Neural Networks (CNN)", "Recurrent Neural Networks (RNN)"],
+      "projects": ["CIFAR-10 Image Classifier", "Sentiment Analysis Engine"],
+      "aiNotes": "High complexity phase. Recommended GPU setup."
+    },
+    {
+      "month": 6,
+      "title": "MLOps & Portfolio Capstone",
+      "hours": "110 hrs",
+      "difficulty": "Advanced",
+      "completion": 0,
+      "topics": ["Model Deployment with FastAPI", "Docker Containerization", "CI/CD for ML Pipelines", "Captsone Architecture & Pitch"],
+      "projects": ["End-to-End Movie Recommendation SaaS"],
+      "aiNotes": "Final portfolio phase. Resume review & interview prep included."
+    }
+  ],
+  "resources": {
+    "youtube": [
+      {
+        "id": "yt1",
+        "title": "Python Full Course for Beginners",
+        "creator": "freeCodeCamp",
+        "duration": "12 hours",
+        "views": "4.2M views",
+        "difficulty": "Beginner",
+        "badge": "Top Recommended",
+        "reason": "✔ Matches your beginner profile · ✔ Fits your 2.5h daily pace",
+        "thumbnail": "▶"
+      },
+      {
+        "id": "yt2",
+        "title": "Mathematics for Machine Learning",
+        "creator": "3Blue1Brown",
+        "duration": "8 hours",
+        "views": "2.8M views",
+        "difficulty": "Intermediate",
+        "badge": "Visual Math",
+        "reason": "✔ Intuitive visual calculus · ✔ Recommended before Neural Networks",
+        "thumbnail": "▶"
+      },
+      {
+        "id": "yt3",
+        "title": "Pandas Data Analysis Tutorial",
+        "creator": "Corey Schafer",
+        "duration": "6 hours",
+        "views": "1.5M views",
+        "difficulty": "Intermediate",
+        "badge": "Code Along",
+        "reason": "✔ Best for data cleaning · ✔ Practice with real datasets",
+        "thumbnail": "▶"
+      },
+      {
+        "id": "yt4",
+        "title": "Machine Learning Algorithms Explained",
+        "creator": "Krish Naik",
+        "duration": "16 hours",
+        "views": "1.9M views",
+        "difficulty": "Intermediate",
+        "badge": "Algorithm Deepdive",
+        "reason": "✔ Covers Scikit-learn pipelines · ✔ Step-by-step code implementation",
+        "thumbnail": "▶"
+      }
+    ],
+    "books": [
+      {
+        "id": "b1",
+        "title": "Python Crash Course (3rd Ed.)",
+        "author": "Eric Matthes",
+        "rating": 4.9,
+        "difficulty": "Beginner",
+        "summary": "Project-based introduction to programming. Covers Python syntax, testing, web apps, and data visualizer."
+      },
+      {
+        "id": "b2",
+        "title": "Hands-On Machine Learning",
+        "author": "Aurélien Géron",
+        "rating": 4.9,
+        "difficulty": "Intermediate",
+        "summary": "The gold-standard practical guide to Scikit-Learn, Keras, and TensorFlow. Includes real-world Jupyter notebooks."
+      },
+      {
+        "id": "b3",
+        "title": "An Introduction to Statistical Learning",
+        "author": "Gareth James et al.",
+        "rating": 4.8,
+        "difficulty": "Intermediate",
+        "summary": "Essential reference for statistical learning algorithms. Covers regression, classification, and tree-based models."
+      }
+    ],
+    "courses": [
+      {
+        "id": "c1",
+        "title": "Machine Learning Specialization",
+        "provider": "Stanford / DeepLearning.AI",
+        "duration": "2 months",
+        "certificate": "Verified Certificate",
+        "difficulty": "Intermediate",
+        "recommendation": "Andrew Ng's flagship course. 4.9 star rating from 4M+ learners worldwide."
+      },
+      {
+        "id": "c2",
+        "title": "Deep Learning Specialization",
+        "provider": "DeepLearning.AI (Coursera)",
+        "duration": "3 months",
+        "certificate": "Verified Certificate",
+        "difficulty": "Advanced",
+        "recommendation": "Master neural networks, CNNs, RNNs, and hyperparameter tuning."
+      },
+      {
+        "id": "c3",
+        "title": "Google Data Analytics Professional",
+        "provider": "Google (Coursera)",
+        "duration": "1.5 months",
+        "certificate": "Professional Cert",
+        "difficulty": "Beginner",
+        "recommendation": "Build foundational confidence in data cleaning, SQL, and Tableau."
+      }
+    ]
+  },
+  "aiDecisions": [
+    {
+      "id": "dec1",
+      "resourceTitle": "Python Full Course for Beginners",
+      "creator": "freeCodeCamp",
+      "type": "YouTube Video",
+      "reasons": [
+        "Matches your current skill level (Beginner profile)",
+        "Fills prerequisite gaps before Machine Learning",
+        "Fits your daily schedule (2.5 hours/day)",
+        "Builds foundation required for Month 2 roadmap",
+        "Similar learners successfully completed this before Regression module"
+      ],
+      "confidence": 96,
+      "priority": "HIGH",
+      "impact": "★★★★★",
+      "estimatedROI": "Very High",
+      "timeRequired": "12 Hours",
+      "expectedOutcome": "Mastery of Python data structures, functions, and OOP principles.",
+      "scores": {
+        "decisionScore": 92,
+        "prerequisiteMatch": 84,
+        "goalAlignment": 100
+      }
+    },
+    {
+      "id": "dec2",
+      "resourceTitle": "Mathematics for Machine Learning",
+      "creator": "3Blue1Brown",
+      "type": "YouTube Series",
+      "reasons": [
+        "Provides intuitive visual understanding of Linear Algebra & Calculus",
+        "Directly addresses your math foundation gap (65% current vs 90% target)",
+        "Matches your visual & interactive learning style preference",
+        "Covers vectors, matrix transformations, and gradient descent intuition",
+        "Rated 4.9/5 by 2.8M self-taught AI engineers"
+      ],
+      "confidence": 94,
+      "priority": "HIGH",
+      "impact": "★★★★★",
+      "estimatedROI": "Critical Foundation",
+      "timeRequired": "8 Hours",
+      "expectedOutcome": "Intuitive grasp of matrix operations and multivariable derivatives.",
+      "scores": {
+        "decisionScore": 95,
+        "prerequisiteMatch": 90,
+        "goalAlignment": 98
+      }
+    },
+    {
+      "id": "dec3",
+      "resourceTitle": "Hands-On Machine Learning (3rd Ed.)",
+      "creator": "Aurélien Géron",
+      "type": "Book Reference",
+      "reasons": [
+        "Industry standard code-first reference for Scikit-Learn & TensorFlow",
+        "Includes runnable Jupyter notebooks matching your hands-on project style",
+        "Covers feature engineering, cross-validation, and ensemble methods",
+        "Recommended in Month 4 of your custom 9-month ML Engineer roadmap",
+        "Paced for 2.5h daily study over 6 weeks"
+      ],
+      "confidence": 92,
+      "priority": "HIGH",
+      "impact": "★★★★★",
+      "estimatedROI": "High Career Value",
+      "timeRequired": "4 Weeks",
+      "expectedOutcome": "Ability to train and evaluate classical & deep learning models.",
+      "scores": {
+        "decisionScore": 90,
+        "prerequisiteMatch": 88,
+        "goalAlignment": 96
+      }
+    },
+    {
+      "id": "dec4",
+      "resourceTitle": "Machine Learning Specialization",
+      "creator": "Andrew Ng — Stanford / DeepLearning.AI",
+      "type": "Course",
+      "reasons": [
+        "Definitive ML curriculum taken by 4M+ students globally",
+        "Rigorous math & auto-graded coding labs in Python",
+        "Provides a verified certificate to boost resume authority",
+        "Covers supervised regression, classification, and neural nets",
+        "Fits cleanly into Month 4 & Month 5 roadmap execution"
+      ],
+      "confidence": 98,
+      "priority": "STRATEGIC",
+      "impact": "★★★★★",
+      "estimatedROI": "Maximum Credibility",
+      "timeRequired": "2 Months",
+      "expectedOutcome": "Verified Stanford/DeepLearning.AI certification & foundational rigor.",
+      "scores": {
+        "decisionScore": 98,
+        "prerequisiteMatch": 92,
+        "goalAlignment": 100
+      }
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "opp1",
+      "title": "GOOGLE SUMMER OF CODE 2026",
+      "category": "Open Source",
+      "eligibility": "Beginner Friendly",
+      "whyRecommended": "You will complete Python and Git foundations 3 weeks before the application window closes.",
+      "applicationWindow": "March - April 2026",
+      "estimatedReadiness": 87,
+      "skillsRequired": ["Python", "Git", "GitHub", "Problem Solving"],
+      "priority": "HIGH",
+      "deadline": "April 15, 2026",
+      "prepTime": "3 Weeks",
+      "expectedSkillGain": "Large-Scale Architecture & Distributed Git Workflows",
+      "careerImpact": "Tier-1 Resume Badge & $3,000 Stipend",
+      "matchScores": {
+        "matchScore": 92,
+        "goalAlignment": 100,
+        "skillReadiness": 87,
+        "portfolioImpact": 96
+      }
+    },
+    {
+      "id": "opp2",
+      "title": "KAGGLE TITANIC: MACHINE LEARNING DISASTER",
+      "category": "Competition",
+      "eligibility": "Beginner / Intermediate",
+      "whyRecommended": "You will finish supervised learning next month. Ideal baseline competition.",
+      "applicationWindow": "Always Open",
+      "estimatedReadiness": 82,
+      "skillsRequired": ["Pandas", "Scikit-Learn", "Feature Engineering", "Logistic Regression"],
+      "priority": "HIGH",
+      "deadline": "Self-Paced",
+      "prepTime": "1 Week",
+      "expectedSkillGain": "Tabular Data Preprocessing, Imputation & Kaggle Leaderboard Exposure",
+      "careerImpact": "Kaggle Competitor Rank & Verifiable Code Notebook",
+      "matchScores": {
+        "matchScore": 89,
+        "goalAlignment": 98,
+        "skillReadiness": 82,
+        "portfolioImpact": 90
+      }
+    },
+    {
+      "id": "opp3",
+      "title": "GLOBAL AGENTIC AI HACKATHON 2026",
+      "category": "Hackathons",
+      "eligibility": "Open to All Developers",
+      "whyRecommended": "Your roadmap predicts 82% readiness before this event. Perfect for showcase.",
+      "applicationWindow": "May 10 - 12, 2026",
+      "estimatedReadiness": 84,
+      "skillsRequired": ["Python", "LLM APIs", "FastAPI", "Vector DBs"],
+      "priority": "HIGH",
+      "deadline": "May 5, 2026",
+      "prepTime": "2 Weeks",
+      "expectedSkillGain": "Autonomous Agent Architecture & Multi-Tool Calling",
+      "careerImpact": "$50k Prize Pool + VC Seed Funding Connections",
+      "matchScores": {
+        "matchScore": 95,
+        "goalAlignment": 100,
+        "skillReadiness": 84,
+        "portfolioImpact": 98
+      }
+    },
+    {
+      "id": "opp4",
+      "title": "DEEPLEARNING.AI MLOPS CERTIFICATION",
+      "category": "Certificates",
+      "eligibility": "Intermediate",
+      "whyRecommended": "Completes Month 6 roadmap goal. Demonstrates end-to-end model deployment.",
+      "applicationWindow": "Rolling Enrollment",
+      "estimatedReadiness": 75,
+      "skillsRequired": ["Docker", "FastAPI", "MLflow", "CI/CD"],
+      "priority": "MEDIUM",
+      "deadline": "Flexible",
+      "prepTime": "4 Weeks",
+      "expectedSkillGain": "Model Monitoring, Drift Detection & Production Deployment",
+      "careerImpact": "Verified MLOps Practitioner Certificate",
+      "matchScores": {
+        "matchScore": 88,
+        "goalAlignment": 95,
+        "skillReadiness": 75,
+        "portfolioImpact": 92
+      }
+    },
+    {
+      "id": "opp5",
+      "title": "NEURIPS / ICML STUDENT RESEARCH PAPER FELLOWSHIP",
+      "category": "Research",
+      "eligibility": "Undergrad / Self-Taught Researchers",
+      "whyRecommended": "Pairs with your math foundation track. Establishes theoretical depth.",
+      "applicationWindow": "June 2026",
+      "estimatedReadiness": 70,
+      "skillsRequired": ["PyTorch", "LaTeX", "Linear Algebra", "Literature Review"],
+      "priority": "STRATEGIC",
+      "deadline": "June 30, 2026",
+      "prepTime": "6 Weeks",
+      "expectedSkillGain": "Academic Writing, Experiment Replication & Peer Review",
+      "careerImpact": "Co-Authorship on Top-Tier AI Workshop Paper",
+      "matchScores": {
+        "matchScore": 85,
+        "goalAlignment": 92,
+        "skillReadiness": 70,
+        "portfolioImpact": 99
+      }
+    },
+    {
+      "id": "opp6",
+      "title": "SCIKIT-LEARN OPEN SOURCE CONTRIBUTOR SPRINT",
+      "category": "Open Source",
+      "eligibility": "Intermediate Python",
+      "whyRecommended": "Contribute directly to the library you use daily in Month 4.",
+      "applicationWindow": "July 2026",
+      "estimatedReadiness": 78,
+      "skillsRequired": ["Python", "Cython", "PyTest", "Git Sphinx"],
+      "priority": "HIGH",
+      "deadline": "July 10, 2026",
+      "prepTime": "2 Weeks",
+      "expectedSkillGain": "Production Code Reviews & Unit Test Rigor",
+      "careerImpact": "Merged PRs in Core Scikit-Learn Repository",
+      "matchScores": {
+        "matchScore": 91,
+        "goalAlignment": 96,
+        "skillReadiness": 78,
+        "portfolioImpact": 97
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Spam Detection Classifier",
+      "difficulty": "Beginner",
+      "skills": ["Python", "Scikit-Learn", "NLP Basics"],
+      "estimatedTime": "6 Hours",
+      "description": "Build an email spam classification API using Naive Bayes and TF-IDF vectorization."
+    },
+    {
+      "id": "p2",
+      "title": "House Price Prediction Engine",
+      "difficulty": "Intermediate",
+      "skills": ["Pandas", "Scikit-Learn", "Regression"],
+      "estimatedTime": "12 Hours",
+      "description": "Predict residential property values using multivariate linear and ridge regression on Kaggle data."
+    },
+    {
+      "id": "p3",
+      "title": "CIFAR-10 Image Classifier",
+      "difficulty": "Intermediate",
+      "skills": ["TensorFlow", "CNNs", "Data Augmentation"],
+      "estimatedTime": "16 Hours",
+      "description": "Train a Convolutional Neural Network to classify 60,000 images across 10 distinct classes."
+    },
+    {
+      "id": "p4",
+      "title": "Movie Recommendation System",
+      "difficulty": "Advanced",
+      "skills": ["Collaborative Filtering", "Cosine Similarity", "FastAPI"],
+      "estimatedTime": "20 Hours",
+      "description": "Develop a hybrid recommendation engine that filters movies by content and user behavior."
+    },
+    {
+      "id": "p5",
+      "title": "AI Resume Screening Tool",
+      "difficulty": "Intermediate",
+      "skills": ["Python", "Spacy", "Cosine Distance"],
+      "estimatedTime": "10 Hours",
+      "description": "Automatically match candidate resumes against job descriptions using keyword embeddings."
+    },
+    {
+      "id": "p6",
+      "title": "Telecom Customer Churn Predictor",
+      "difficulty": "Intermediate",
+      "skills": ["XGBoost", "Feature Engineering", "ROC-AUC"],
+      "estimatedTime": "14 Hours",
+      "description": "Identify customers at risk of cancelling subscription services using gradient boosted decision trees."
+    }
+  ],
+  "todayPlan": {
+    "goal": "Master Pandas Data Wrangling & Indexing",
+    "studyTime": "2.5 Hours Scheduled Today",
+    "tasks": [
+      { "id": 1, "title": "Watch Corey Schafer Pandas Tutorial (Lesson 3-4)", "completed": true, "time": "45 min" },
+      { "id": 2, "title": "Solve 5 Pandas DataFrame Filter & GroupBy Exercises", "completed": false, "time": "60 min" },
+      { "id": 3, "title": "Review Vectorized Math vs Loop Performance Notes", "completed": false, "time": "45 min" }
+    ],
+    "nextMilestone": "Month 3 Analytics Capstone",
+    "recommendedVideo": "Pandas Data Manipulation in 30 Minutes",
+    "todayReading": "Python Crash Course — Chapter 15: Generating Data",
+    "quote": "Success is the sum of small efforts repeated day in and day out.",
+    "aiMotivation": "You've completed 7 days in a row! Maintaining this streak will put you 3 weeks ahead of schedule."
+  },
+  "aiInsights": [
+    "You learn 1.4x faster when building practical projects compared to passive video watching.",
+    "Complete Statistics & Probability modules before diving into Deep Learning hyperparameter tuning.",
+    "Watch fewer overview videos and focus on shipping 2 code repositories this week.",
+    "Your learning velocity improved by +12% this week based on completed daily tasks.",
+    "Based on your current 7-day consistency streak, you are projected to reach job-readiness 1 month early."
+  ],
+  "aiMemory": {
+    "timeline": [
+      { "period": "Yesterday", "status": "Completed", "item": "Python OOP Concepts & Inheritance", "type": "Completed Topic" },
+      { "period": "Today", "status": "Working on", "item": "NumPy Arrays & Pandas DataFrame Indexing", "type": "Active Module" },
+      { "period": "Tomorrow", "status": "Next Up", "item": "Data Cleaning, Handling Missing Values & Imputation", "type": "Upcoming Milestone" }
+    ],
+    "adaptiveNotes": [
+      "User demonstrates high recall on code syntax when paired with interactive exercises.",
+      "Pace multiplier increased from 1.0x to 1.15x following 7 days of completed daily focus blocks."
+    ]
+  },
+  "achievements": [
+    { "id": "a1", "title": "7 Day Streak", "description": "Maintained an unbroken 7-day daily study habit.", "unlocked": true, "badge": "🔥" },
+    { "id": "a2", "title": "Python Beginner", "description": "Successfully completed Python CS Fundamentals month.", "unlocked": true, "badge": "🐍" },
+    { "id": "a3", "title": "First Project", "description": "Shipped CLI Task Automation project to GitHub.", "unlocked": true, "badge": "⚡" },
+    { "id": "a4", "title": "Top Consistency", "description": "Achieved >90% task completion 2 weeks in a row.", "unlocked": true, "badge": "🏆" },
+    { "id": "a5", "title": "Quick Learner", "description": "Finished Month 1 curriculum 4 days early.", "unlocked": true, "badge": "🚀" }
+  ]
+}
